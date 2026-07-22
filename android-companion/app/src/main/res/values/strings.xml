@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">YoIt</string>
+    <string name="widget_description">แสดง post-it ที่เลือกจาก YoIt</string>
+</resources>
+

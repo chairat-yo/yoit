@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+src-tauri/target/
+src-tauri/gen/
+.idea/
+.vscode/
+*.log
+android-companion/.gradle/
+android-companion/build/
+android-companion/local.properties
+android-companion/app/google-services.json
+android-companion/app/build/
+*.jks
+*.keystore

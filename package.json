@@ -1,0 +1,24 @@
+{
+  "name": "yoit-post-it",
+  "private": true,
+  "version": "0.3.2",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "tauri": "tauri",
+    "desktop:dev": "tauri dev",
+    "desktop:build:x64": "tauri build --target x86_64-pc-windows-msvc",
+    "desktop:build:arm64": "tauri build --target aarch64-pc-windows-msvc"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.1",
+    "@tauri-apps/plugin-notification": "2.3.3",
+    "firebase": "12.16.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.4",
+    "typescript": "7.0.2",
+    "vite": "8.1.5"
+  }
+}
